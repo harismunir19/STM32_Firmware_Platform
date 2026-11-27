@@ -1,0 +1,12 @@
+../Core/Src/bootloader.c:56:6:Bootloader_Init	4	static
+../Core/Src/bootloader.c:70:35:Bootloader_GetHeader	16	static
+../Core/Src/bootloader.c:79:17:Bootloader_GetApplicationAddress	16	static
+../Core/Src/bootloader.c:88:13:Bootloader_IsValidImageRange	24	static
+../Core/Src/bootloader.c:142:13:Bootloader_IsValidStackPointer	16	static
+../Core/Src/bootloader.c:175:13:Bootloader_IsValidResetHandler	32	static
+../Core/Src/bootloader.c:220:10:Bootloader_CalculateCRC32	32	static
+../Core/Src/bootloader.c:261:13:Bootloader_ValidateSlot	40	static
+../Core/Src/bootloader.c:389:6:Bootloader_ValidateApplication	16	static
+../Core/Src/bootloader.c:428:13:Bootloader_ExecuteApplication	0	static,ignoring_inline_asm
+../Core/Src/bootloader.c:445:6:Bootloader_JumpToApplication	48	static,ignoring_inline_asm
+../Core/Src/bootloader.c:579:6:Bootloader_SelectAndStartApplication	24	static

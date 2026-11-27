@@ -1,0 +1,12 @@
+../Core/Src/bootloader.c:56:6:Bootloader_Init	1
+../Core/Src/bootloader.c:70:35:Bootloader_GetHeader	1
+../Core/Src/bootloader.c:79:17:Bootloader_GetApplicationAddress	1
+../Core/Src/bootloader.c:88:13:Bootloader_IsValidImageRange	8
+../Core/Src/bootloader.c:142:13:Bootloader_IsValidStackPointer	4
+../Core/Src/bootloader.c:175:13:Bootloader_IsValidResetHandler	4
+../Core/Src/bootloader.c:220:10:Bootloader_CalculateCRC32	5
+../Core/Src/bootloader.c:261:13:Bootloader_ValidateSlot	12
+../Core/Src/bootloader.c:389:6:Bootloader_ValidateApplication	3
+../Core/Src/bootloader.c:428:13:Bootloader_ExecuteApplication	1
+../Core/Src/bootloader.c:445:6:Bootloader_JumpToApplication	4
+../Core/Src/bootloader.c:579:6:Bootloader_SelectAndStartApplication	8
