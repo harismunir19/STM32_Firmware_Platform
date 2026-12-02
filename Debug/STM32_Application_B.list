@@ -39,9 +39,9 @@ Idx Name          Size      VMA       LMA       File off  Algn
                   CONTENTS, READONLY, DEBUGGING, OCTETS
  17 .debug_line   000049b3  00000000  00000000  0001b9ab  2**0
                   CONTENTS, READONLY, DEBUGGING, OCTETS
- 18 .debug_str    0007bcef  00000000  00000000  0002035e  2**0
+ 18 .debug_str    0007bcee  00000000  00000000  0002035e  2**0
                   CONTENTS, READONLY, DEBUGGING, OCTETS
- 19 .comment      00000043  00000000  00000000  0009c04d  2**0
+ 19 .comment      00000043  00000000  00000000  0009c04c  2**0
                   CONTENTS, READONLY
  20 .debug_frame  00000c50  00000000  00000000  0009c090  2**2
                   CONTENTS, READONLY, DEBUGGING, OCTETS
@@ -138,7 +138,7 @@ __STATIC_FORCEINLINE void __DSB(void)
  8012570:	4805      	ldr	r0, [pc, #20]	@ (8012588 <main+0x3c>)
  8012572:	f000 fc1b 	bl	8012dac <HAL_GPIO_TogglePin>
     HAL_Delay(LED_TOGGLE_INTERVAL_MS);
- 8012576:	20c8      	movs	r0, #200	@ 0xc8
+ 8012576:	2014      	movs	r0, #20
  8012578:	f000 f974 	bl	8012864 <HAL_Delay>
     HAL_GPIO_TogglePin(GPIOA, GPIO_PIN_5);
  801257c:	bf00      	nop

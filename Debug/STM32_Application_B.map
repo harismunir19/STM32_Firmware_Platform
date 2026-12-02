@@ -2388,17 +2388,17 @@ LOAD C:/ST/STM32CubeIDE_2.2.0/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.exte
  .debug_line    0x000031d2      0x9c1 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.o
  .debug_line    0x00003b93      0xe20 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.o
 
-.debug_str      0x00000000    0x7bcef
- .debug_str     0x00000000    0x7bcef ./Core/Src/main.o
-                              0x7b0da (size before relaxing)
- .debug_str     0x0007bcef    0x7ade0 ./Core/Src/stm32f1xx_hal_msp.o
- .debug_str     0x0007bcef    0x7adf5 ./Core/Src/stm32f1xx_it.o
- .debug_str     0x0007bcef    0x7ae0b ./Core/Src/system_stm32f1xx.o
- .debug_str     0x0007bcef       0x7d ./Core/Startup/startup_stm32f103rbtx.o
- .debug_str     0x0007bcef    0x7b53e ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.o
- .debug_str     0x0007bcef    0x7b48a ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.o
- .debug_str     0x0007bcef    0x7b191 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.o
- .debug_str     0x0007bcef    0x7b23a ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.o
+.debug_str      0x00000000    0x7bcee
+ .debug_str     0x00000000    0x7bcee ./Core/Src/main.o
+                              0x7b0d9 (size before relaxing)
+ .debug_str     0x0007bcee    0x7ade0 ./Core/Src/stm32f1xx_hal_msp.o
+ .debug_str     0x0007bcee    0x7adf5 ./Core/Src/stm32f1xx_it.o
+ .debug_str     0x0007bcee    0x7ae0b ./Core/Src/system_stm32f1xx.o
+ .debug_str     0x0007bcee       0x7d ./Core/Startup/startup_stm32f103rbtx.o
+ .debug_str     0x0007bcee    0x7b53e ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.o
+ .debug_str     0x0007bcee    0x7b48a ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_cortex.o
+ .debug_str     0x0007bcee    0x7b191 ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_gpio.o
+ .debug_str     0x0007bcee    0x7b23a ./Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal_rcc.o
 
 .comment        0x00000000       0x43
  .comment       0x00000000       0x43 ./Core/Src/main.o
